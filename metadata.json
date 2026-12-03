@@ -2,8 +2,9 @@
 	"name" : "Asus ZenBook Duo Integration",
 	"description" : "Integrate the features of the Asus ZenBook Duo into GNOME",
 	"uuid" : "zenbook-duo@laurinneff.ch",
-	"version" : 11,
+	"version" : 12,
 	"shell-version" : [
+		"51",
 		"50",
 		"49",
 		"48",

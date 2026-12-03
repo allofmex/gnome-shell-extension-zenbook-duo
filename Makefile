@@ -1,4 +1,4 @@
-VERSION = 11
+VERSION = 12
 
 EXTENSION_INSTALL_DIR = "$(HOME)/.local/share/gnome-shell/extensions/zenbook-duo@laurinneff.ch"
 
